@@ -13,6 +13,7 @@
 ## Experience
 
 I've worked as a Service Desk Advisor, Customer Service Advisor and Remote Customer Service Specialist. My experience includes troubleshooting account access, identity verification and online submission issues, using ServiceNow and Jira to manage tickets, prioritise incidents and escalate complex queries.
+
 I've also used Microsoft Dynamics and CRM systems to investigate billing, account and digital service issues. Across these roles, I've developed strong customer relationship, problem-solving and communication skills, taking ownership of queries, managing expectations and collaborating with internal teams to deliver effective resolutions.
 
 ## Career goals
