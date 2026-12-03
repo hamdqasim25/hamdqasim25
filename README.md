@@ -18,7 +18,7 @@ I've also used Microsoft Dynamics and CRM systems to investigate billing, accoun
 
 ## Career goals
 
-**My next role.** I’m building on my service desk experience to move into IT support or junior systems administration. I’m studying for CompTIA A+ and working through Windows and Linux command-line modules. In Systems Support Labs, my first planned exercise is a Windows DNS fault. I’ll document which checks help me find the cause, how I verify the fix and which commands are worth adding to AstroBase.
+**My next role.** I’m building on my service desk experience to move into IT support or junior systems administration. I’m studying for CompTIA A+ and working through Windows and Linux command-line modules. I’ve completed Windows and Linux support labs and documented how I diagnosed each fault and verified the fix.
 
 **Longer term.** I want to work in IT infrastructure and cloud DevOps. I’ve started with GitHub Actions, which already runs automated checks for PayCalc and SPLITMate. Once I’ve improved PayCalc’s interface, I plan to package it with Docker and use that pipeline to deploy it to the cloud. From there, I’ll practise monitoring a release and rolling it back if something goes wrong.
 
@@ -26,9 +26,8 @@ I've also used Microsoft Dynamics and CRM systems to investigate billing, accoun
 
 ### 🛠️ [Systems Support Labs](https://github.com/hamdqasim25/systems-support-labs) | IT Infrastructure & Administration
 
-- Set up a lab index and a reusable ticket template to document symptoms, diagnostic checks, fixes and verification.
-- My first planned lab is a Windows DNS fault. I’ll capture command output before and after the fix to show that name resolution works again. [View the lab plan](https://github.com/hamdqasim25/systems-support-labs/blob/main/labs/001-windows-dns/README.md)
-- After DNS, I’ll investigate Windows account access and Linux file permissions, then write a read-only disk-space report in PowerShell.
+- **Windows DNS fault.** I tested both DNS servers and found that the IPv6 resolver could still answer IPv4 address queries. After reproducing the fault, I restored the DNS settings and verified the site opened in Edge. [Lab 001 ticket and screenshots](https://github.com/hamdqasim25/systems-support-labs/tree/main/labs/001-windows-dns)
+- **Linux script permissions.** I traced a Bash script’s `Permission denied` error to a missing execute bit, granted execute permission to the owner and reran the script as the same user to verify the report. [Lab 002 ticket and screenshots](https://github.com/hamdqasim25/systems-support-labs/tree/main/labs/002-linux-script-permissions)
 
 ### 💷 [PayCalc](https://github.com/hamdqasim25/take-home-pay-calculator) | Application Support, Testing & Automation
 
