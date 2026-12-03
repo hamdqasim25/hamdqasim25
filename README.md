@@ -3,20 +3,23 @@
 <p align="center">Greater Manchester, UK</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hamdi-qaim25" title="Connect on LinkedIn"><img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/linkedin/linkedin-original.svg" height="50" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/hamdi-qasim25" title="Connect on LinkedIn"><img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/linkedin/linkedin-original.svg" height="50" alt="LinkedIn"></a>
   &nbsp;&nbsp;
   <a href="mailto:hamdi.qasim25@outlook.com" title="Email Hamdi"><img src="https://raw.githubusercontent.com/loryanstrant/MicrosoftCloudLogos/8dbed75ed3c44904362f8a4c2abb44624a2e46b1/logos/outlook/outlook-512.png" height="50" alt="Outlook"></a>
   &nbsp;&nbsp;
   <a href="https://docs.google.com/document/d/1UpkMzT4ZnD_oGAefLWs_Nmmdkk6YpID4G0U-8HUAEus/preview" title="View CV"><img src="./assets/cv-icon.svg" width="45" height="50" alt="View CV"></a>
 </p>
 
-I’ve worked as a Service Desk Advisor, Customer Service Advisor and Remote Customer Service Specialist. In first-line support, I helped people regain account access, prioritised incidents and documented the checks I’d run before escalating a ticket. In customer service, I investigated billing and online service issues and followed up with customers to explain the outcome.
+## Experience
+
+I've worked as a Service Desk Advisor, Customer Service Advisor and Remote Customer Service Specialist. My experience includes troubleshooting account access, identity verification and online submission issues, using ServiceNow and Jira to manage tickets, prioritise incidents and escalate complex queries.
+I've also used Microsoft Dynamics and CRM systems to investigate billing, account and digital service issues. Across these roles, I've developed strong customer relationship, problem-solving and communication skills, taking ownership of queries, managing expectations and collaborating with internal teams to deliver effective resolutions.
 
 ## Career goals
 
 **My next role.** I’m building on my service desk experience to move into IT support or junior systems administration. I’m studying for CompTIA A+ and working through Windows and Linux command-line modules. In Systems Support Labs, my first planned exercise is a Windows DNS fault. I’ll document which checks help me find the cause, how I verify the fix and which commands are worth adding to AstroBase.
 
-**Longer term.** I want to work in cloud DevOps. I’ve started with GitHub Actions, which already runs automated checks for PayCalc and SPLITMate. Once I’ve improved PayCalc’s interface, I plan to package it with Docker and use that pipeline to deploy it to the cloud. From there, I’ll practise monitoring a release and rolling it back if something goes wrong.
+**Longer term.** I want to work in IT infrastructure and cloud DevOps. I’ve started with GitHub Actions, which already runs automated checks for PayCalc and SPLITMate. Once I’ve improved PayCalc’s interface, I plan to package it with Docker and use that pipeline to deploy it to the cloud. From there, I’ll practise monitoring a release and rolling it back if something goes wrong.
 
 ## Featured projects
 
@@ -55,6 +58,8 @@ I’ve worked as a Service Desk Advisor, Customer Service Advisor and Remote Cus
 **IT & Networking:** Windows, Linux, TCP/IP, DNS, DHCP
 
 **Tools:** Git, GitHub, VS Code, PowerShell, Bash
+
+**Ticketing Systems:** ServiceNow, Jira
 
 <h2 align="center">🏆 Certifications &amp; badges</h2>
 
